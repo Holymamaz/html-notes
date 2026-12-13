@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BH FARM | Meta Ads Tracking & Registration Guide</title>
+<meta name="description" content="Practical guide to tracking Meta ads, LINE OA clicks, and paid aquaculture course registrations for BH FARM.">
+<style>
+:root{--navy:#12344a;--blue:#1677a8;--teal:#137b80;--green:#23845b;--ink:#243640;--muted:#647680;--bg:#f3f7f8;--line:#dce6e9;--white:#fff;--soft:#eaf5f8;--mint:#eaf6ef;--amber:#fff6e8;--shadow:0 12px 34px rgba(18,52,74,.08)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--blue)}.wrap{width:min(1120px,calc(100% - 34px));margin:auto}
+.hero{background:linear-gradient(120deg,#10344a,#126b7e 58%,#25835f);color:#fff;padding:58px 0 48px}
+.kicker{text-transform:uppercase;letter-spacing:.15em;font-size:.76rem;font-weight:800;color:#c5eee0}
+h1{font-size:clamp(2.2rem,5vw,4rem);line-height:1.08;letter-spacing:-.04em;max-width:900px;margin:12px 0}
+.hero p{max-width:800px;color:#e0f0f2;font-size:1.1rem}
+.hero-pics{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:12px;margin-top:28px}
+.hero-pics img{width:100%;height:150px;object-fit:cover;border-radius:14px;border:1px solid #ffffff55}
+main{padding:32px 0 65px}.toc,section{background:var(--white);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow)}
+.toc{padding:20px 24px;margin-bottom:22px}.toc strong{color:var(--navy)}.toc ul{display:flex;flex-wrap:wrap;gap:8px 22px;padding-left:18px;margin:8px 0 0}.toc a{text-decoration:none;font-size:.92rem}
+section{padding:clamp(21px,4vw,36px);margin:22px 0}
+h2{color:var(--navy);font-size:clamp(1.55rem,3vw,2.1rem);line-height:1.2;margin:0 0 12px;letter-spacing:-.025em}
+h3{color:var(--navy);font-size:1.2rem;margin:23px 0 8px}
+.lead{font-size:1.06rem;color:#465d68}.small{font-size:.87rem;color:var(--muted)}
+.pill{display:inline-block;padding:3px 10px;border-radius:30px;background:var(--soft);color:#145d7c;font-size:.74rem;font-weight:800}.pill.green{background:var(--mint);color:#176342}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.tile{border:1px solid var(--line);border-radius:14px;overflow:hidden}.tile img{width:100%;height:180px;object-fit:cover;display:block}.tile div{padding:16px}.tile h3{margin:0 0 5px}
+.note,.warn,.tip{padding:15px 18px;border-radius:0 10px 10px 0;margin:17px 0}.note{background:#eff8f3;border-left:4px solid var(--green)}.warn{background:var(--amber);border-left:4px solid #c58a2b}.tip{background:#eef6fa;border-left:4px solid var(--blue)}
+.box{border:1px solid var(--line);border-radius:14px;padding:18px;margin:15px 0;background:#fbfdfd}
+table{border-collapse:collapse;width:100%;font-size:.93rem;margin:13px 0}th,td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#edf5f7;color:var(--navy)}.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px}
+pre{white-space:pre;overflow-x:auto;background:#102b3a;color:#e8f5f7;padding:17px;border-radius:12px;font:13px/1.55 ui-monospace,SFMono-Regular,Consolas,monospace;margin:12px 0}
+code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}.copy-row{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:16px}.copybtn{border:0;background:#176b79;color:white;padding:9px 13px;border-radius:8px;cursor:pointer;font-weight:700}.copybtn:hover{background:#105565}
+.funnel{display:flex;flex-direction:column;align-items:center;gap:7px;margin:24px auto}.step{padding:13px 18px;text-align:center;border-radius:11px;color:#17445b;font-weight:750}.step small{display:block;font-weight:450}.s1{width:100%;background:#dceef7}.s2{width:84%;background:#cce7ed}.s3{width:68%;background:#cce9d7}.s4{width:52%;background:#a9d8b9}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:18px}.checklist li{margin:7px 0}
+.metric{background:#f3f8fa;border:1px solid var(--line);border-radius:12px;padding:14px}.metric strong{display:block;color:var(--navy);font-size:1.35rem}
+footer{background:#10344a;color:#dcecf0;text-align:center;padding:26px 0;font-size:.9rem}
+@media(max-width:720px){.grid,.cols{grid-template-columns:1fr}.hero-pics{grid-template-columns:1fr}.hero-pics img{height:155px}th,td{font-size:.86rem;padding:9px}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+ <div class="kicker">BH FARM · Meta Ads implementation guide</div>
+ <h1>Track Ads, LINE OA Clicks & Paid Course Registrations</h1>
+ <p>A practical tracking plan for your aquaculture course funnel: Facebook and Instagram ads → Astro landing page → LINE OA → bank transfer → confirmed registration.</p>
+ <div class="hero-pics">
+  <img src="https://images.unsplash.com/photo-1530053969600-caed2596d242?auto=format&fit=crop&w=900&q=85" alt="Fish swimming underwater">
+  <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=85" alt="Green agricultural landscape">
+  <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=900&q=85" alt="Customer completing an online transaction">
+ </div>
+ <p class="small" style="color:#d6e9eb">Illustrative photos load from Unsplash and require an internet connection.</p>
+</div></header>
+<main class="wrap">
+<nav class="toc"><strong>Contents</strong><ul>
+<li><a href="#summary">Recommended setup</a></li><li><a href="#journey">Customer journey</a></li><li><a href="#campaign">Campaign settings</a></li>
+<li><a href="#pixel">Install Meta Pixel</a></li><li><a href="#buttons">Track 6–7 LINE buttons</a></li><li><a href="#custom">Custom conversion</a></li>
+<li><a href="#events">Event plan</a></li><li><a href="#payment">Track actual payments</a></li><li><a href="#utm">UTM & attribution</a></li><li><a href="#metrics">Performance dashboard</a></li><li><a href="#launch">Implementation checklist</a></li>
+</ul></nav>
+
+<section id="summary">
+<h2>1. Your setup and the recommended approach</h2>
+<p class="lead">Based on the details you provided: your landing page is built with <strong>Astro</strong>, Meta Pixel is <strong>not installed yet</strong>, and your team records registrations in <strong>Google Sheets</strong>.</p>
+<div class="table-wrap"><table><tr><th>Item</th><th>Recommendation</th></tr>
+<tr><td>Campaign objective</td><td><strong>Leads</strong> is the goal to test first, because the business needs prospective course registrations.</td></tr>
+<tr><td>Conversion location</td><td><strong>Website</strong></td></tr>
+<tr><td>Performance goal</td><td><strong>Maximize number of conversions</strong>, if available for the selected setup.</td></tr>
+<tr><td>Initial conversion event</td><td><strong>LineOA_Click</strong> custom event / custom conversion, if selectable and eligible for optimization.</td></tr>
+<tr><td>Fallback while tracking is new</td><td><strong>Traffic → Landing Page Views</strong> if the Leads setup does not allow your custom event or there is not enough conversion data.</td></tr>
+<tr><td>Actual business KPI</td><td><strong>Cost per paid participant</strong>, not just clicks or messages.</td></tr></table></div>
+<div class="warn"><strong>Important qualification:</strong> Meta's available conversion locations, performance goals and event choices vary by account, campaign setup and current product interface. Do not assume a custom event will always be selectable for optimization in a Leads campaign. Check the options shown in your Ads Manager. Start by collecting reliable events, then test optimization against the deepest event that has enough volume.</div>
+<p>The LINE button click is a <strong>high-intent proxy</strong>, not a completed lead or sale. A click does not prove that the person added LINE OA, chatted, transferred money or completed registration.</p>
+</section>
+
+<section id="journey">
+<h2>2. Map the complete customer journey</h2>
+<div class="funnel">
+ <div class="step s1">FACEBOOK / INSTAGRAM AD<small>Person sees your aquaculture course promotion</small></div><div>↓</div>
+ <div class="step s2">NUXT 3 LANDING PAGE<small>PageView / ViewContent events</small></div><div>↓</div>
+ <div class="step s3">LINE OA BUTTON CLICK<small>Custom event: LineOA_Click</small></div><div>↓</div>
+ <div class="step s3">LINE OA CONVERSATION<small>Customer adds BH FARM and chats</small></div><div>↓</div>
+ <div class="step s3">BANK TRANSFER & SLIP<small>Team verifies payment manually</small></div><div>↓</div>
+ <div class="step s4">CONFIRMED REGISTRATION<small>Customer name, phone and payment confirmed</small></div>
+</div>
+<div class="warn"><strong>Tracking boundary:</strong> Meta Pixel running on your website can track activity on the website. It cannot automatically see a LINE friend-add, LINE chat, bank transfer or payment slip. Those later steps must be recorded in your registration workflow and reported back separately if you want Meta to learn from them.</div>
+</section>
+
+<section id="campaign">
+<h2>3. Campaign objective and Ads Manager settings</h2>
+<h3>Suggested starting configuration</h3>
+<div class="box">
+<p><span class="pill">CAMPAIGN LEVEL</span></p><p><strong>Objective: Leads</strong></p>
+<p><span class="pill">AD SET LEVEL</span></p>
+<table><tr><th>Setting</th><th>Starting selection</th></tr>
+<tr><td>Conversion location</td><td>Website</td></tr><tr><td>Performance goal</td><td>Maximize number of conversions, if offered</td></tr>
+<tr><td>Dataset</td><td>Your BH FARM Meta Pixel / Dataset</td></tr><tr><td>Conversion event</td><td>LineOA_Click custom conversion, if selectable</td></tr>
+<tr><td>Website</td><td>https://course.bh-farm.com/</td></tr></table>
+<p><span class="pill">AD LEVEL</span></p><ul><li>Use your course promotion video or creative.</li><li>CTA: Learn More or Sign Up.</li><li>Destination URL: your course landing page, with UTM parameters.</li></ul>
+</div>
+<h3>Why not choose a native Messaging Apps destination?</h3>
+<p>Meta's native click-to-message destinations commonly include Messenger, Instagram Direct and WhatsApp. LINE OA is not normally one of the standard native messaging destinations. You can link to LINE from your own landing page, but Meta does not automatically observe the LINE conversation.</p>
+<div class="tip"><strong>Practical testing strategy:</strong> Initially collect PageView, ViewContent and LineOA_Click data. If Leads with Website and your custom event is available and eligible, test it. If not, use Traffic optimized for Landing Page Views while you validate the funnel. Later, when you have enough verified registration events, evaluate whether deeper conversion optimization is supported and has sufficient signal.</div>
+</section>
+
+<section id="pixel">
+<h2>4. Install Meta Pixel on your Astro website</h2>
+<p>First create or select your Pixel/Dataset in <strong>Meta Events Manager → Connect Data → Web</strong>. Copy the Pixel ID. Add the Pixel once in the shared Astro layout used by your course landing page, so it loads on every page where you want tracking.</p>
+<h3>Recommended Astro implementation</h3>
+<p>For a typical Astro project, place the code in your shared layout, for example <code>src/layouts/BaseLayout.astro</code>, inside the document's <code>&lt;head&gt;</code>. If your project uses a differently named shared layout, use that file instead. This keeps the Pixel and the shared LINE button listener in one place.</p>
+<pre id="pixelcode"><code>&lt;!-- src/layouts/BaseLayout.astro --&gt;
+&lt;html lang="en"&gt;
+  &lt;head&gt;
+    &lt;meta charset="UTF-8" /&gt;
+    &lt;meta name="viewport" content="width=device-width" /&gt;
+
+    &lt;!-- Meta Pixel: replace YOUR_PIXEL_ID with your real Pixel ID --&gt;
+    &lt;script is:inline&gt;
+      !function(f,b,e,v,n,t,s)
+      {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+      n.queue=[];t=b.createElement(e);t.async=!0;
+      t.src=v;s=b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t,s)}
+      (window, document,'script',
+      'https://connect.facebook.net/en_US/fbevents.js');
+
+      fbq('init', 'YOUR_PIXEL_ID');
+      fbq('track', 'PageView');
+    &lt;/script&gt;
+    &lt;noscript&gt;
+      &lt;img height="1" width="1" style="display:none"
+        src="https://www.facebook.com/tr?id=YOUR_PIXEL_ID&amp;ev=PageView&amp;noscript=1"
+        alt="" /&gt;
+    &lt;/noscript&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;slot /&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+<div class="copy-row"><span class="small">Copy the Astro layout example</span><button class="copybtn" onclick="copyCode('pixelcode')">Copy code</button></div>
+<p>Replace <code>YOUR_PIXEL_ID</code> in both places with the numeric Pixel ID from Events Manager. If you already have a shared Astro layout, add the Pixel code to its existing <code>&lt;head&gt;</code>; do not create a second HTML document or duplicate the site's existing layout.</p>
+<div class="warn"><strong>Important:</strong> Do not install the Pixel separately in every page component if those pages already use the same shared layout. That can cause duplicate initialization and duplicate events. Install it once in the common layout.</div>
+<h3>Track page views when Astro client-side navigation is enabled</h3>
+<p>If your site uses normal full-page navigation, the base code above sends a PageView each time a page loads. If your project uses Astro's <code>ClientRouter</code> (formerly View Transitions) so navigation happens without a full document reload, add a page-load listener to track subsequent navigations. Use this only when client-side navigation is enabled; avoid sending a second PageView for the initial page load.</p>
+<pre id="routecode"><code>&lt;!-- Add once in the shared layout, after the Pixel base code --&gt;
+&lt;script is:inline&gt;
+  document.addEventListener('astro:page-load', function () {
+    // The initial page view is already sent by fbq('track', 'PageView')
+    // in the Pixel base code. Track only later Astro client navigations.
+    if (window.__bhFarmAstroPageViewReady) {
+      if (typeof fbq === 'function') {
+        fbq('track', 'PageView');
+      }
+    } else {
+      window.__bhFarmAstroPageViewReady = true;
+    }
+  });
+&lt;/script&gt;</code></pre>
+<div class="copy-row"><span class="small">Copy optional Astro navigation example</span><button class="copybtn" onclick="copyCode('routecode')">Copy code</button></div>
+<p class="small">Use this optional snippet only if Astro ClientRouter is active and you have verified the initial event sequence in Events Manager. If the project uses ordinary page loads, omit it. Your developer should test that one real page view produces one PageView event.</p>
+</section>
+
+<section id="buttons">
+<h2>5. Track all 6–7 LINE OA buttons with one event listener</h2>
+<p>You do <strong>not</strong> need seven Pixel installations or seven different event names. Use one custom event called <code>LineOA_Click</code> and pass a parameter that identifies which button was clicked.</p>
+<div class="table-wrap"><table><tr><th>Button section</th><th>Parameter value</th></tr>
+<tr><td>Hero section</td><td><code>hero</code></td></tr><tr><td>Course details</td><td><code>course_details</code></td></tr>
+<tr><td>Learning contents</td><td><code>learning_contents</code></td></tr><tr><td>Why BH FARM</td><td><code>why_bhfarm</code></td></tr>
+<tr><td>Gallery</td><td><code>gallery</code></td></tr><tr><td>Contact section</td><td><code>contact</code></td></tr><tr><td>Footer</td><td><code>footer</code></td></tr></table></div>
+<h3>Step A — Add a data attribute to each LINE link</h3>
+<p>In your Astro page/component, keep the LINE URL and add <code>data-line-cta</code> with a unique section name. Examples:</p>
+<pre id="buttoncode"><code>&lt;!-- Hero section in an .astro component --&gt;
+&lt;a
+  href="https://page.line.me/190hhtvh?oat_content=url&amp;openQrModal=true"
+  data-line-cta="hero"&gt;
+  Reserve Your Seat
+&lt;/a&gt;
+
+&lt;!-- Contact section in an .astro component --&gt;
+&lt;a
+  href="https://page.line.me/190hhtvh?oat_content=url&amp;openQrModal=true"
+  data-line-cta="contact"&gt;
+  Contact Us on LINE
+&lt;/a&gt;</code></pre>
+<div class="copy-row"><span class="small">Copy Astro HTML button examples</span><button class="copybtn" onclick="copyCode('buttoncode')">Copy code</button></div>
+<h3>Step B — Add one shared click listener</h3>
+<p>Put this script once in the shared Astro layout, after the Pixel base code, or place it in a shared client-side JavaScript file loaded by that layout. The delegated listener works for all links with the attribute, including buttons in different page sections.</p>
+<pre id="eventcode"><code>&lt;!-- Add once in the shared Astro layout --&gt;
+&lt;script is:inline&gt;
+  document.addEventListener('click', function (event) {
+    const target = event.target;
+
+    if (!(target instanceof Element)) return;
+
+    const button = target.closest('[data-line-cta]');
+    if (!button) return;
+
+    const location = button.getAttribute('data-line-cta') || 'unknown';
+
+    if (typeof fbq === 'function') {
+      fbq('trackCustom', 'LineOA_Click', {
+        button_location: location
+      });
+    }
+  });
+&lt;/script&gt;</code></pre>
+<div class="copy-row"><span class="small">Copy shared Astro click-tracking code</span><button class="copybtn" onclick="copyCode('eventcode')">Copy code</button></div>
+<div class="note"><strong>Result:</strong> one event name, many button locations. In Events Manager you can see the custom event and its parameter. Use the parameter for analysis; do not create a separate conversion for every button unless you have a specific reporting need.</div>
+<h3>Important reliability consideration</h3>
+<p>A normal click event is sent asynchronously just before the browser leaves for LINE. Some clicks may be lost if navigation happens immediately. Test this carefully. If needed, have your developer use a redirect endpoint that logs the click server-side and then redirects to LINE, or implement a tested Pixel event callback before navigating. Do not add an arbitrary long delay that makes the button feel broken.</p>
+</section>
+
+<section id="custom">
+<h2>6. Create a Custom Conversion in Meta Events Manager</h2>
+<ol>
+<li>Open <strong>Meta Events Manager</strong> and select your BH FARM Pixel/Dataset.</li>
+<li>Open <strong>Custom Conversions</strong>.</li>
+<li>Choose to create a custom conversion associated with your website dataset.</li>
+<li>Select the custom event <code>LineOA_Click</code> as the rule, if it appears.</li>
+<li>Name it <strong>BH FARM – LINE OA Click</strong>.</li>
+<li>Save and test that the event and conversion are being received.</li>
+</ol>
+<p><strong>Difference:</strong> <code>LineOA_Click</code> is the custom event sent by your website. <strong>BH FARM – LINE OA Click</strong> is a custom conversion definition in Events Manager that uses that event as its rule.</p>
+<div class="warn">A custom conversion may be reportable without necessarily being selectable as an optimization event in every campaign configuration. Check Ads Manager's actual event selector. If unavailable, do not invent a Lead or Purchase event to work around it. Use Landing Page Views as a temporary optimization goal while collecting accurate data.</div>
+</section>
+
+<section id="events">
+<h2>7. Recommended event tracking plan</h2>
+<div class="table-wrap"><table><tr><th>Event</th><th>When to send it</th><th>What it measures</th></tr>
+<tr><td><code>PageView</code></td><td>When the landing page loads</td><td>Website visits</td></tr>
+<tr><td><code>ViewContent</code></td><td>When the course content page is viewed</td><td>Course-page interest</td></tr>
+<tr><td><code>LineOA_Click</code></td><td>When any LINE OA button is clicked</td><td>Intent to contact BH FARM</td></tr>
+<tr><td><code>Lead</code></td><td>When a prospect has genuinely completed your defined lead/registration step</td><td>Qualified lead or completed registration, depending on your definition</td></tr>
+<tr><td><code>Purchase</code></td><td>After payment has been verified</td><td>Actual paid registration revenue</td></tr>
+<tr><td><code>CompleteRegistration</code></td><td>After required details and payment are confirmed</td><td>Fully completed course registration</td></tr></table></div>
+<div class="warn"><strong>Never fire Purchase or Lead merely because someone clicks LINE.</strong> The event must represent the action its name claims. If you send a Purchase event, use the real confirmed payment amount and currency, for example <code>value: 1200</code> and <code>currency: 'THB'</code>.</div>
+</section>
+
+<section id="payment">
+<h2>8. Connect confirmed payments from Google Sheets to Meta</h2>
+<p>Your website Pixel cannot see the customer's LINE chat or bank transfer. Since you currently use Google Sheets, the practical next stage is to record the confirmed registration in the sheet and then send an appropriate server-side event through Meta Conversions API (CAPI), or use a suitable offline/CRM event workflow.</p>
+<div class="funnel">
+ <div class="step s1">CUSTOMER CLICKS FACEBOOK AD<small>Meta ad interaction and website visit</small></div><div>↓</div>
+ <div class="step s2">WEBSITE PIXEL<small>PageView and LineOA_Click</small></div><div>↓</div>
+ <div class="step s3">LINE OA + BANK TRANSFER<small>Conversation and manual payment</small></div><div>↓</div>
+ <div class="step s3">GOOGLE SHEETS<small>Staff marks payment and registration confirmed</small></div><div>↓</div>
+ <div class="step s4">META CONVERSIONS API<small>Send confirmed Purchase / CompleteRegistration event</small></div>
+</div>
+<h3>Suggested Google Sheets columns</h3>
+<div class="table-wrap"><table><tr><th>Column</th><th>Purpose</th></tr>
+<tr><td>Registration ID</td><td>Unique internal record ID</td></tr><tr><td>Customer name</td><td>Registration administration</td></tr>
+<tr><td>Phone</td><td>Customer contact and, with appropriate notice/consent, matching</td></tr><tr><td>Payment status</td><td>Pending / Paid / Refunded</td></tr>
+<tr><td>Amount</td><td>Confirmed amount received</td></tr><tr><td>Payment date</td><td>Date payment was verified</td></tr>
+<tr><td>Registration status</td><td>Pending / Confirmed / Cancelled</td></tr><tr><td>UTM source / campaign / content</td><td>Campaign attribution captured from the landing-page visit</td></tr>
+<tr><td>fbclid / fbp / fbc</td><td>Ad/browser attribution identifiers, where lawfully and technically available</td></tr></table></div>
+<h3>Example event payload concept</h3>
+<p>This is an illustrative server-side payload structure, not a complete ready-to-run integration. Your developer must implement authentication, hashing, event IDs, consent checks and Meta's current API version and schema.</p>
+<pre id="capicode"><code>{
+  "data": [{
+    "event_name": "Purchase",
+    "event_time": 1790000000,
+    "event_id": "bhfarm-registration-unique-id",
+    "action_source": "website",
+    "user_data": {
+      "ph": ["SHA256_HASHED_NORMALIZED_PHONE"],
+      "external_id": ["SHA256_HASHED_INTERNAL_CUSTOMER_ID"],
+      "fbp": "BROWSER_FBP_IF_AVAILABLE",
+      "fbc": "CLICK_FBC_IF_AVAILABLE"
+    },
+    "custom_data": {
+      "currency": "THB",
+      "value": 1200
+    }
+  }]
+}</code></pre>
+<div class="copy-row"><span class="small">Copy illustrative CAPI payload</span><button class="copybtn" onclick="copyCode('capicode')">Copy code</button></div>
+<div class="warn"><strong>Do not copy this example straight into production.</strong> The timestamp, identifiers and hashes are placeholders. Meta's CAPI requirements and supported action_source values must be checked against the current official documentation. Never expose your Meta access token in browser JavaScript or in a public Nuxt client bundle. Send events from a secure server or trusted integration.</div>
+<h3>Deduplication and attribution</h3>
+<ul><li>Use a unique event ID for each real purchase.</li><li>If the same purchase is sent through Pixel and CAPI, use matching event name and event ID to support deduplication.</li><li>Preserve original browser/click identifiers when possible and permitted.</li><li>Do not send bank account numbers, full payment slips or unnecessary personal data to Meta.</li></ul>
+<p>For an initial manual process, staff can mark a row as Paid in Google Sheets. A later automation can detect the status change and send the CAPI event securely. Ensure that the automation sends each confirmed payment only once.</p>
+</section>
+
+<section id="utm">
+<h2>9. Use UTM parameters to distinguish your advertisements</h2>
+<p>Use different <code>utm_content</code> values for each creative. Example landing-page destinations:</p>
+<pre id="utmcode"><code>https://course.bh-farm.com/?utm_source=facebook
+&amp;utm_medium=paid
+&amp;utm_campaign=aquaculture_course
+&amp;utm_content=fish_video
+
+https://course.bh-farm.com/?utm_source=facebook
+&amp;utm_medium=paid
+&amp;utm_campaign=aquaculture_course
+&amp;utm_content=ras_video
+
+https://course.bh-farm.com/?utm_source=facebook
+&amp;utm_medium=paid
+&amp;utm_campaign=aquaculture_course
+&amp;utm_content=course_promo</code></pre>
+<div class="copy-row"><span class="small">Copy UTM examples</span><button class="copybtn" onclick="copyCode('utmcode')">Copy code</button></div>
+<p>Store the UTM values on the landing page (for example, in a first-party session or your registration system) so staff can associate a later registration with the original campaign when the customer can be reliably identified.</p>
+<h3>Preserve attribution identifiers</h3>
+<p>Your developer can capture the URL's <code>fbclid</code> parameter and browser identifiers such as <code>_fbp</code> and <code>_fbc</code>, where available and where the user has given the required consent. Store them securely with the lead record. The difficult part is linking the original website visitor to the later LINE customer. UTM parameters by themselves do not solve that identity link.</p>
+<div class="tip"><strong>Practical fallback:</strong> Ask new registrants which promotion or advertisement brought them to BH FARM and record the answer. This is less automated, but useful while you build the full attribution workflow.</div>
+</section>
+
+<section id="metrics">
+<h2>10. What should BH FARM measure?</h2>
+<div class="table-wrap"><table><tr><th>Metric</th><th>Calculation</th></tr>
+<tr><td>Cost per visitor</td><td>Ad spend ÷ landing page visitors</td></tr>
+<tr><td>Cost per LINE click</td><td>Ad spend ÷ LINE button clicks</td></tr>
+<tr><td>LINE click rate</td><td>LINE clicks ÷ landing page visitors × 100</td></tr>
+<tr><td>Registration rate</td><td>Confirmed registrations ÷ LINE clicks × 100</td></tr>
+<tr><td>Cost per registration</td><td>Ad spend ÷ confirmed registrations</td></tr>
+<tr><td>Cost per paid participant</td><td>Ad spend ÷ paid participants</td></tr></table></div>
+<div class="cols">
+ <div class="metric"><span class="small">Illustrative ad spend</span><strong>฿3,000</strong></div>
+ <div class="metric"><span class="small">Landing page visitors</span><strong>1,000</strong></div>
+ <div class="metric"><span class="small">LINE button clicks</span><strong>100</strong></div>
+ <div class="metric"><span class="small">Paid participants</span><strong>15</strong></div>
+ <div class="metric"><span class="small">Cost per LINE click</span><strong>฿30</strong></div>
+ <div class="metric"><span class="small">Cost per paid participant</span><strong>฿200</strong></div>
+</div>
+<p class="small">Illustrative figures only; these are not BH FARM's actual results.</p>
+<div class="note"><strong>Your ultimate KPI should be cost per paid participant.</strong> A campaign with inexpensive LINE clicks may still produce few paid registrations. Optimize for real business outcomes, not just the easiest metric to generate.</div>
+</section>
+
+<section id="launch">
+<h2>11. BH FARM implementation checklist</h2>
+<h3>Phase 1 — Website tracking (do first)</h3>
+<ul class="checklist"><li>☐ Create or select BH FARM Pixel/Dataset in Events Manager.</li><li>☐ Add Pixel base code to the Astro client plugin.</li><li>☐ Confirm PageView appears in Events Manager Test Events.</li><li>☐ Add ViewContent if it represents a meaningful course-page view.</li><li>☐ Add <code>data-line-cta</code> to every LINE OA button.</li><li>☐ Install the shared LineOA_Click listener once.</li><li>☐ Test every button and check its button_location parameter.</li></ul>
+<h3>Phase 2 — Campaign launch</h3>
+<ul class="checklist"><li>☐ Create a Leads campaign with Website conversion location if suitable.</li><li>☐ Check whether LineOA_Click custom conversion is available for optimization.</li><li>☐ If not, use Traffic / Landing Page Views as a temporary starting point.</li><li>☐ Add distinct UTM content values to each ad creative.</li></ul>
+<h3>Phase 3 — Registration and payment data</h3>
+<ul class="checklist"><li>☐ Add campaign source and registration status fields to Google Sheets.</li><li>☐ Record payment only after staff verifies the transfer.</li><li>☐ Define exactly when a Lead, Purchase and CompleteRegistration should fire.</li><li>☐ Implement secure server-side CAPI/offline event reporting.</li><li>☐ Prevent duplicate purchase events and protect customer data.</li></ul>
+<h3>Phase 4 — Optimize</h3>
+<ul class="checklist"><li>☐ Compare cost per landing-page visitor and LINE click.</li><li>☐ Compare confirmed and paid registrations by campaign and creative.</li><li>☐ Calculate cost per paid participant.</li><li>☐ Increase budget on ads that produce actual paid registrations.</li></ul>
+</section>
+
+<section>
+<h2>12. Official resources</h2>
+<ul>
+<li><a href="https://www.facebook.com/business/ads" target="_blank" rel="noopener">Meta for Business — Ads</a></li>
+<li><a href="https://www.facebook.com/business/help/952192354843755" target="_blank" rel="noopener">Meta Pixel setup and implementation resources</a></li>
+<li><a href="https://developers.facebook.com/docs/meta-pixel/" target="_blank" rel="noopener">Meta Pixel developer documentation</a></li>
+<li><a href="https://developers.facebook.com/docs/marketing-api/conversions-api/" target="_blank" rel="noopener">Conversions API developer documentation</a></li>
+<li><a href="https://support.google.com/analytics/answer/10917952" target="_blank" rel="noopener">Google Analytics — URL campaign parameters (UTMs)</a></li>
+<li><a href="https://nuxt.com/docs/guide/directory-structure/plugins" target="_blank" rel="noopener">Astro — Plugins documentation</a></li>
+</ul>
+<p class="small">Meta's interface and API requirements can change. Verify current settings and technical requirements before deploying code to production.</p>
+</section>
+</main>
+<footer><div class="wrap">BH FARM · Aquaculture Course Advertising & Measurement<br>Prepared as a practical implementation guide for a Astro website and Google Sheets registration workflow.</div></footer>
+<script>
+function copyCode(id){
+ const el=document.getElementById(id);
+ const text=el.innerText;
+ if(navigator.clipboard && window.isSecureContext){
+  navigator.clipboard.writeText(text).then(()=>notify('Code copied!')).catch(()=>fallbackCopy(text));
+ }else{fallbackCopy(text);}
+}
+function fallbackCopy(text){
+ const area=document.createElement('textarea');area.value=text;area.style.position='fixed';area.style.opacity='0';
+ document.body.appendChild(area);area.select();
+ try{document.execCommand('copy');notify('Code copied!')}catch(e){notify('Select and copy the code manually.')}
+ area.remove();
+}
+function notify(message){
+ let n=document.getElementById('copyNotice');
+ if(!n){n=document.createElement('div');n.id='copyNotice';n.style.cssText='position:fixed;bottom:18px;right:18px;background:#12344a;color:white;padding:10px 16px;border-radius:9px;z-index:99;box-shadow:0 5px 20px #0003';document.body.appendChild(n);}
+ n.textContent=message;n.style.display='block';setTimeout(()=>n.style.display='none',1800);
+}
+</script>
+</body>
+</html>

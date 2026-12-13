@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="A practical guide to the six Meta Facebook Ads campaign objectives, with BH FARM aquaculture examples.">
+<title>Facebook Ads Objectives — A Practical Guide for BH FARM</title>
+<style>
+:root{
+  --navy:#12324a;--blue:#1677a8;--sky:#eaf5fa;--green:#23845b;
+  --mint:#eaf6ef;--ink:#20313d;--muted:#60717d;--line:#dce5e9;
+  --paper:#fff;--bg:#f3f7f8;--gold:#b97816;--shadow:0 12px 35px rgba(18,50,74,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--blue)}
+.container{width:min(1120px,calc(100% - 36px));margin:auto}
+.hero{background:linear-gradient(120deg,#10354c 0%,#126d83 55%,#25835f 100%);color:#fff;padding:64px 0 54px;overflow:hidden}
+.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:.76rem;font-weight:800;color:#bfe8dc}
+h1{font-size:clamp(2.25rem,5vw,4.25rem);line-height:1.08;letter-spacing:-.04em;max-width:820px;margin:14px 0}
+.hero p{max-width:720px;color:#e3f2f3;font-size:1.12rem}
+.hero-art{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
+.hero-art img{height:130px;width:calc(33.333% - 8px);min-width:190px;object-fit:cover;border-radius:15px;border:1px solid #ffffff55}
+main{padding:38px 0 70px}
+nav.toc{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 24px;margin-bottom:28px;box-shadow:var(--shadow)}
+nav strong{display:block;margin-bottom:8px;color:var(--navy)}
+nav ul{display:flex;flex-wrap:wrap;gap:8px 22px;margin:0;padding-left:18px}
+nav a{text-decoration:none;font-size:.93rem}
+section{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:clamp(22px,4vw,38px);margin:24px 0;box-shadow:var(--shadow)}
+h2{font-size:clamp(1.55rem,3vw,2.1rem);line-height:1.2;color:var(--navy);margin:0 0 14px;letter-spacing:-.025em}
+h3{font-size:1.25rem;color:var(--navy);margin:24px 0 8px}
+.lead{font-size:1.08rem;color:#405561}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.objective{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff}
+.objective img{width:100%;height:190px;object-fit:cover;display:block}
+.objective .body{padding:18px}
+.objective h3{margin:0 0 6px}
+.pill{display:inline-block;border-radius:99px;padding:3px 10px;background:var(--sky);color:#145b7b;font-size:.75rem;font-weight:800;letter-spacing:.02em}
+.pill.green{background:var(--mint);color:#176342}
+table{border-collapse:collapse;width:100%;margin:16px 0;font-size:.95rem}
+th,td{text-align:left;padding:12px 13px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:#edf5f7;color:var(--navy);font-weight:750}
+tr:last-child td{border-bottom:0}
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px}
+.note{padding:15px 18px;border-left:4px solid var(--green);background:#f0f8f3;border-radius:0 10px 10px 0;margin:18px 0}
+.warning{padding:15px 18px;border-left:4px solid var(--gold);background:#fff8ed;border-radius:0 10px 10px 0;margin:18px 0}
+.example{background:#f3f8fa;border:1px solid #dcebef;border-radius:14px;padding:18px;margin:16px 0}
+.example strong{color:var(--navy)}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.funnel{display:flex;flex-direction:column;align-items:center;gap:9px;margin:25px auto;max-width:720px}
+.funnel-step{padding:15px 20px;text-align:center;border-radius:12px;color:#17445b;font-weight:750}
+.funnel-step small{display:block;font-weight:450}
+.s1{width:100%;background:#dceef7}.s2{width:83%;background:#cce7ed}.s3{width:66%;background:#cce9d7}.s4{width:49%;background:#a9d8b9}
+.arrow{color:#71848e;font-size:1.2rem}
+.quiz{background:#f5f9fa;border:1px solid var(--line);border-radius:16px;padding:20px}
+.quiz label{display:block;padding:10px 12px;border:1px solid var(--line);border-radius:10px;margin:8px 0;background:#fff;cursor:pointer}
+.quiz label:hover{border-color:var(--blue)}
+.quiz input{margin-right:9px;accent-color:var(--green)}
+.result{margin-top:14px;padding:16px;border-radius:12px;background:var(--mint);display:none}
+.result strong{font-size:1.3rem;color:#176342}
+footer{background:#10354c;color:#dcecf0;padding:28px 0;text-align:center;font-size:.9rem}
+small.caption{display:block;color:var(--muted);font-size:.82rem;margin-top:7px}
+@media(max-width:720px){.grid,.two-col{grid-template-columns:1fr}.hero{padding:46px 0 38px}.hero-art img{width:100%;height:150px}.objective img{height:210px}th,td{padding:10px;font-size:.88rem}}
+</style>
+</head>
+<body>
+<header class="hero">
+ <div class="container">
+  <div class="eyebrow">A practical Meta Ads learning guide</div>
+  <h1>Understanding the 6 Facebook Ads Campaign Objectives</h1>
+  <p>Learn what each objective does, when to use it, and how to apply it to BH FARM's aquaculture courses, fish ponds and equipment business.</p>
+  <div class="hero-art">
+   <img src="https://images.unsplash.com/photo-1530053969600-caed2596d242?auto=format&fit=crop&w=900&q=85" alt="Fish swimming underwater">
+   <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=85" alt="Green agricultural landscape">
+   <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=85" alt="Person working with a laptop">
+  </div>
+  <small class="caption" style="color:#d4e8eb">Illustrative photography. Images load from Unsplash when connected to the internet.</small>
+ </div>
+</header>
+<main class="container">
+<nav class="toc">
+ <strong>In this guide</strong>
+ <ul>
+  <li><a href="#overview">The six objectives</a></li><li><a href="#details">Detailed explanations</a></li>
+  <li><a href="#compare">Comparison table</a></li><li><a href="#bhfarm">BH FARM campaign examples</a></li>
+  <li><a href="#funnel">Marketing funnel</a></li><li><a href="#quiz">Decision guide</a></li>
+  <li><a href="#next">What to learn next</a></li>
+ </ul>
+</nav>
+
+<section id="overview">
+ <h2>1. Understanding the six objectives</h2>
+ <p class="lead">Meta Ads Manager provides six main campaign objectives. Choose the one that best matches the action you want people to take after seeing your advertisement.</p>
+ <div class="grid">
+  <article class="objective"><img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=85" alt="Person viewing digital content"><div class="body"><span class="pill">GET NOTICED</span><h3>1. Awareness</h3><p>Build recognition and reach people who may remember your business, brand or products.</p></div></article>
+  <article class="objective"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=85" alt="Website analytics on a screen"><div class="body"><span class="pill">GET VISITORS</span><h3>2. Traffic</h3><p>Send people to your website, landing page, app destination or another supported destination.</p></div></article>
+  <article class="objective"><img src="https://images.unsplash.com/photo-1611162616475-46b635cb6868?auto=format&fit=crop&w=900&q=85" alt="Social media content on a phone"><div class="body"><span class="pill">GET INTERACTIONS</span><h3>3. Engagement</h3><p>Encourage video views, post interactions or conversations with your business.</p></div></article>
+  <article class="objective"><img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=900&q=85" alt="Customer completing an online form"><div class="body"><span class="pill green">FIND PROSPECTS</span><h3>4. Leads</h3><p>Collect contact details or inquiries from people interested in your products or services.</p></div></article>
+  <article class="objective"><img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9?auto=format&fit=crop&w=900&q=85" alt="Mobile phone showing apps"><div class="body"><span class="pill">GET APP USERS</span><h3>5. App Promotion</h3><p>Encourage people to install your mobile app or take valuable actions inside it.</p></div></article>
+  <article class="objective"><img src="https://images.unsplash.com/photo-1556740749-887f6717d7e4?auto=format&fit=crop&w=900&q=85" alt="Online shopping and payment"><div class="body"><span class="pill green">GENERATE PURCHASES</span><h3>6. Sales</h3><p>Find people more likely to purchase products or complete other valuable conversion actions.</p></div></article>
+ </div>
+ <div class="note"><strong>Key concept:</strong> Meta uses your chosen objective and performance goal to optimize ad delivery toward people more likely to take the selected action. The same creative can perform differently under different objectives.</div>
+</section>
+
+<section id="details">
+ <h2>2. Detailed explanation: when and how to use each objective</h2>
+ <h3>1. Awareness — make people familiar with your business</h3>
+ <p><strong>Main purpose:</strong> Increase visibility and brand recognition. This is about being noticed, not necessarily generating immediate inquiries.</p>
+ <p><strong>Suitable activities:</strong> Introduce BH FARM; show pond products; share educational RAS videos; tell your farm's story; announce an upcoming training event.</p>
+ <div class="example"><strong>BH FARM example:</strong> Run a 30-second video showing your fish ponds, filtration system and fish. Target relevant audiences interested in fish farming and aquaculture.</div>
+ <p><strong>What Meta may optimize for:</strong> Reach, impressions, ad recall or video-view-related performance goals, depending on the setup.</p>
+ <p><strong>Use it when:</strong> Your brand is new, you are launching a product, building recognition or announcing an event.</p>
+ <div class="warning"><strong>Remember:</strong> Awareness is not the best first choice when your main goal is to collect customer inquiries. Seeing an ad does not mean someone intends to buy.</div>
+
+ <h3>2. Traffic — bring visitors to a destination</h3>
+ <p><strong>Main purpose:</strong> Send people from Facebook or Instagram to a website, landing page or another destination.</p>
+ <p><strong>Suitable activities:</strong> Promote a course landing page, send visitors to product pages, share educational articles or direct people to event information.</p>
+ <div class="example"><strong>BH FARM example:</strong> Advertise your aquaculture course with a “Learn More” button. The visitor lands on your page and can review course contents, date, location, fees and registration instructions.</div>
+ <table><tr><th>Optimization</th><th>Meaning</th></tr><tr><td>Link clicks</td><td>People click the link in your advertisement.</td></tr><tr><td>Landing page views</td><td>People successfully load and view the destination page.</td></tr></table>
+ <p><strong>Use it when:</strong> You want website visits, blog readers or visitors to a landing page. For website campaigns, Landing Page Views are often more meaningful than clicks alone.</p>
+ <div class="warning"><strong>Remember:</strong> A person who clicks frequently is not necessarily a potential customer. Traffic does not automatically optimize for purchases or qualified leads.</div>
+
+ <h3>3. Engagement — encourage interactions and conversations</h3>
+ <p><strong>Main purpose:</strong> Encourage people to interact with your Facebook or Instagram content, watch videos or start conversations with your business.</p>
+ <p><strong>Suitable activities:</strong> Get likes, comments and shares; promote educational videos; encourage messages; increase interactions with your Page or event.</p>
+ <div class="example"><strong>BH FARM example:</strong> Promote a video demonstrating installation of a 4-metre pond. Encourage people to watch, comment with questions and share it. Alternatively, use a message-focused setup to invite customer questions.</div>
+ <p><strong>Two useful approaches:</strong></p>
+ <ul><li><strong>Video engagement:</strong> Promote RAS, stocking density, biofloc and water-quality videos. Video viewers can become an audience for future retargeting.</li><li><strong>Messaging engagement:</strong> Use a “Send Message” call to action when you want customers to start a conversation.</li></ul>
+ <p><strong>Use it when:</strong> You want video views, post interactions or conversations through supported messaging destinations.</p>
+ <div class="note"><strong>Engagement vs Traffic:</strong> Engagement can optimize for people likely to watch or interact with content. Traffic can optimize for people likely to click a link and visit a destination.</div>
+
+ <h3>4. Leads — find potential customers</h3>
+ <p><strong>Main purpose:</strong> Collect contact information or inquiries from people who have expressed interest in your business.</p>
+ <p><strong>Suitable activities:</strong> Instant forms, course registration interest, quotation requests, consultation requests, messaging leads and calls.</p>
+ <div class="example"><strong>BH FARM course example:</strong> Create a Leads campaign with an Instant Form. Ask for the person's name, phone number, province, fish-farming experience and interest in attending the course. Follow up with people who submit the form.</div>
+ <p><strong>What Meta may optimize for:</strong> Completed instant forms, website lead submissions, messaging inquiries or calls, depending on the conversion location and performance goal.</p>
+ <p><strong>Use it when:</strong> You organize seminars, sell products that need consultation, provide quotations or want a database of prospective customers.</p>
+ <div class="warning"><strong>Remember:</strong> Measure lead quality, not only lead volume. Some people submit forms without serious buying intentions.</div>
+
+ <h3>5. App Promotion — get people to install and use your app</h3>
+ <p><strong>Main purpose:</strong> Increase mobile app installs or encourage valuable actions inside an app.</p>
+ <p><strong>Suitable activities:</strong> App installation, user registration, in-app purchases, subscriptions and re-engagement.</p>
+ <div class="example"><strong>Hypothetical BH FARM example:</strong> If BH FARM develops a fish-farm management app for tracking growth, feeding schedules and water quality, App Promotion could help find people likely to install and use it.</div>
+ <p><strong>Use it when:</strong> Your business has a mobile application and wants more downloads or in-app activity.</p>
+ <p><strong>For BH FARM:</strong> You probably do not need this objective unless you develop your own mobile application.</p>
+
+ <h3>6. Sales — optimize for purchases and conversions</h3>
+ <p><strong>Main purpose:</strong> Find people more likely to purchase products or complete other valuable conversion actions.</p>
+ <p><strong>Suitable activities:</strong> Website purchases, product catalog advertising, retargeting, repeat purchases and supported messaging-based sales setups.</p>
+ <div class="example"><strong>BH FARM example:</strong> Sell PVC-lined ponds, water pumps, air pumps, filters and probiotics through an online store. A visitor views a 4-metre pond but leaves without purchasing. You can retarget that visitor with a relevant pond advertisement. With correct tracking, Meta can optimize toward purchase events.</div>
+ <p><strong>What Meta may optimize for:</strong> Purchases, purchase value, add-to-cart events or other selected conversion events.</p>
+ <p><strong>Use it when:</strong> Customers can purchase through a suitable destination and you have correctly configured tracking, ideally Meta Pixel and Conversions API for a website.</p>
+ <div class="warning"><strong>Remember:</strong> Sales does not automatically mean every customer journey is trackable. If customers buy after a conversation, choose a suitable messaging setup and measurement approach rather than assuming website purchase optimization will capture it.</div>
+</section>
+
+<section id="compare">
+ <h2>3. Comparing all six objectives</h2>
+ <p class="lead">Use this table as a quick reference when creating a campaign.</p>
+ <div class="table-wrap"><table>
+ <thead><tr><th>Objective</th><th>What you want</th><th>Example KPI</th></tr></thead>
+ <tbody>
+ <tr><td><strong>Awareness</strong></td><td>People know your brand</td><td>Reach, impressions, ad recall</td></tr>
+ <tr><td><strong>Traffic</strong></td><td>People visit your website</td><td>Landing page views, cost per view</td></tr>
+ <tr><td><strong>Engagement</strong></td><td>People interact with you</td><td>Video views, interactions, conversations</td></tr>
+ <tr><td><strong>Leads</strong></td><td>People become prospects</td><td>Cost per lead, qualified lead rate</td></tr>
+ <tr><td><strong>App Promotion</strong></td><td>People install your app</td><td>Cost per install, in-app events</td></tr>
+ <tr><td><strong>Sales</strong></td><td>People purchase</td><td>Cost per purchase, ROAS</td></tr>
+ </tbody></table></div>
+ <p><strong>ROAS</strong> means Return on Ad Spend: the revenue attributed to advertising divided by the amount spent on that advertising.</p>
+</section>
+
+<section id="bhfarm">
+ <h2>4. Which objectives should BH FARM use?</h2>
+ <div class="two-col">
+  <div>
+   <h3>Promoting an aquaculture course</h3>
+   <ol>
+    <li><strong>Awareness or Engagement:</strong> Promote educational videos about fish farming and RAS to build interest.</li>
+    <li><strong>Leads:</strong> Find people interested in attending and collect registration details.</li>
+    <li><strong>Retargeting:</strong> Reach people who watched videos, engaged with your Page or visited the course landing page.</li>
+   </ol>
+  </div>
+  <div>
+   <h3>Selling fish ponds and equipment</h3>
+   <ol>
+    <li><strong>Awareness or Engagement:</strong> Demonstrate pond systems, installation and fish-farming techniques.</li>
+    <li><strong>Leads:</strong> Generate inquiries from people requesting pond prices or quotations.</li>
+    <li><strong>Retargeting:</strong> Re-engage people who watched videos, interacted with your Page or visited your website.</li>
+   </ol>
+  </div>
+ </div>
+ <div class="note"><strong>Important for your course landing page:</strong> If you want people to visit the page, use Traffic with a landing-page-view goal. If you want people to submit a registration form, use Leads. If registration happens by scanning a LINE OA QR code, Traffic can bring people to the page or LINE destination, but Meta will not automatically know that someone completed registration unless suitable conversion tracking is implemented.</div>
+</section>
+
+<section id="funnel">
+ <h2>5. Understanding the customer journey: the marketing funnel</h2>
+ <p class="lead">Customers often move through several stages before purchasing. The funnel helps you think about what information and action are appropriate at each stage.</p>
+ <div class="funnel">
+  <div class="funnel-step s1">AWARENESS<small>People discover BH FARM</small></div><div class="arrow">↓</div>
+  <div class="funnel-step s2">INTEREST<small>People watch videos and visit your website</small></div><div class="arrow">↓</div>
+  <div class="funnel-step s3">CONSIDERATION<small>People ask questions and request quotations</small></div><div class="arrow">↓</div>
+  <div class="funnel-step s4">CONVERSION<small>People register or purchase</small></div>
+ </div>
+ <p>Campaign objectives can support different stages, but this is not a rigid sequence. Someone who already knows your company may be ready to request a quotation immediately. You do not need to run all six objectives for every business.</p>
+</section>
+
+<section id="quiz">
+ <h2>6. Quick decision guide</h2>
+ <p class="lead">Choose what you want people to do after seeing your advertisement.</p>
+ <div class="quiz">
+  <div id="questions">
+   <label><input type="radio" name="goal" value="Awareness"> I want people to know BH FARM and see our brand.</label>
+   <label><input type="radio" name="goal" value="Traffic"> I want people to visit my aquaculture course landing page.</label>
+   <label><input type="radio" name="goal" value="Engagement"> I want people to watch my fish-farming videos.</label>
+   <label><input type="radio" name="goal" value="Engagement"> I want people to comment, share or message my business.</label>
+   <label><input type="radio" name="goal" value="Leads"> I want people to register their interest in my aquaculture course.</label>
+   <label><input type="radio" name="goal" value="App Promotion"> I want people to install my mobile application.</label>
+   <label><input type="radio" name="goal" value="Sales"> I want people to purchase products from my online store.</label>
+  </div>
+  <div class="result" id="result" aria-live="polite"><span>Recommended objective</span><br><strong id="objectiveName"></strong><p id="objectiveReason"></p></div>
+ </div>
+</section>
+
+<section id="next">
+ <h2>7. Recommended learning path</h2>
+ <p>After understanding campaign objectives, learn these concepts in order:</p>
+ <ol>
+  <li><strong>Campaign objectives:</strong> What we covered in this guide.</li>
+  <li><strong>Campaign structure:</strong> Understand Campaign, Ad Set and Ad.</li>
+  <li><strong>Audience targeting:</strong> Find the right customers.</li>
+  <li><strong>Ad placements:</strong> Facebook Feed, Instagram Feed, Reels, Stories and more.</li>
+  <li><strong>Budget and bidding:</strong> Manage advertising costs.</li>
+  <li><strong>Ad creatives:</strong> Create effective images, videos and copywriting.</li>
+  <li><strong>Pixel and conversion tracking:</strong> Measure actual results.</li>
+  <li><strong>Retargeting:</strong> Advertise to people who have already interacted with your business.</li>
+  <li><strong>Campaign analysis:</strong> Interpret results and optimize performance.</li>
+ </ol>
+ <div class="note"><strong>Suggested next lesson:</strong> Campaign Structure — Campaign vs. Ad Set vs. Ad. Understanding these three levels makes the rest of Facebook advertising much easier, especially when managing multiple BH FARM campaigns.</div>
+ <p>For current official guidance, visit <a href="https://www.facebook.com/business/ads" target="_blank" rel="noopener">Meta for Business — Ads</a> and the <a href="https://www.facebook.com/business/learn" target="_blank" rel="noopener">Meta Blueprint learning resources</a>.</p>
+</section>
+</main>
+<footer><div class="container">BH FARM • Facebook Ads Learning Notes<br>Educational guide. Meta Ads Manager features and available performance goals may change over time.</div></footer>
+<script>
+const reasons={
+ Awareness:"Optimize for brand exposure and reach.",
+ Traffic:"Optimize for visits to your landing page or another destination.",
+ Engagement:"Optimize for interactions, video views or conversations.",
+ Leads:"Optimize for completed registrations or qualified inquiries.",
+ "App Promotion":"Optimize for app installs or in-app actions.",
+ Sales:"Optimize for purchases and purchase value."
+};
+document.querySelectorAll('input[name="goal"]').forEach(input=>{
+ input.addEventListener('change',()=>{
+  document.getElementById('objectiveName').textContent=input.value;
+  document.getElementById('objectiveReason').textContent=reasons[input.value];
+  document.getElementById('result').style.display='block';
+ });
+});
+</script>
+</body>
+</html>
