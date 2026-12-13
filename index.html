@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My HTML Files</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, sans-serif; }
+    body { margin: 0; min-height: 100vh; background: #f4f7fb; color: #172033; }
+    main { max-width: 900px; margin: 0 auto; padding: 48px 24px; }
+    h1 { margin: 0 0 8px; font-size: clamp(2rem, 5vw, 3rem); }
+    .intro { margin: 0 0 28px; color: #536176; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+    .card { display: block; padding: 20px; border: 1px solid #d9e1ed; border-radius: 14px; background: #fff; color: inherit; text-decoration: none; box-shadow: 0 3px 12px #1720330a; transition: transform .15s, box-shadow .15s, border-color .15s; }
+    .card:hover, .card:focus-visible { transform: translateY(-2px); border-color: #4776e6; box-shadow: 0 8px 22px #17203318; outline: none; }
+    .card strong { display: block; margin-bottom: 6px; color: #2457c5; font-size: 1.05rem; }
+    .card span { color: #65738a; font-size: .9rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>My HTML Files</h1>
+    <p class="intro">Choose a page to open.</p>
+    <section class="grid" aria-label="HTML files">
+      <a class="card" href="Google%20Ads%20-%20all%20types.html" target="_blank" rel="noopener"><strong>Google Ads — all types</strong><span>Open the Google Ads reference</span></a>
+      <a class="card" href="battery-report.html" target="_blank" rel="noopener"><strong>Battery report</strong><span>Open the battery report</span></a>
+      <a class="card" href="bh_farm_google_ads_performance_guide.html" target="_blank" rel="noopener"><strong>BH Farm Google Ads performance guide</strong><span>Open the performance guide</span></a>
+      <a class="card" href="facebook_ads_objectives_guide.html" target="_blank" rel="noopener"><strong>Facebook Ads objectives guide</strong><span>Open the objectives guide</span></a>
+      <a class="card" href="meta-ads-tracking.html" target="_blank" rel="noopener"><strong>Meta Ads tracking</strong><span>Open the tracking reference</span></a>
+      <a class="card" href="website_components_reference_gallery_12.html" target="_blank" rel="noopener"><strong>Website components gallery</strong><span>Open the components gallery</span></a>
+    </section>
+  </main>
+</body>
+</html>
