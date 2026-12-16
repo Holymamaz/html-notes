@@ -1,0 +1,100 @@
+<p>To connect <strong>Google Analytics 4 (GA4)</strong>, <strong>Google Tag Manager (GTM)</strong>, and your <strong>WordPress</strong> website cleanly, you should connect <strong>WordPress &rarr; GTM</strong>, and then connect <strong>GTM &rarr; GA4</strong>. Do not install GA4 directly into WordPress, or you will double-count visitors.</p>
+
+<hr>
+
+<h2>Phase 1: Set Up Google Analytics 4 (GA4)</h2>
+<p>First, create your analytics property and get your <strong>Measurement ID</strong>.</p>
+<ol>
+  <li>Go to <a href="https://analytics.google.com" target="_blank" rel="noopener noreferrer">analytics.google.com</a> and sign in.</li>
+  <li>Click <strong>Admin</strong> (the gear icon in the bottom-left corner).</li>
+  <li>Click <strong>+ Create</strong> &rarr; <strong>Property</strong>.</li>
+  <li>Enter a <strong>Property Name</strong> (e.g., your website name), select your <strong>Reporting Time Zone</strong> and <strong>Currency</strong>, and click <strong>Next</strong>.</li>
+  <li>Fill out your business details and business objectives, then click <strong>Create</strong>.</li>
+  <li>On the "Start collecting data" screen, select <strong>Web</strong> as your platform.</li>
+  <li>Enter your <strong>Website URL</strong> (without <code>https://</code>) and a <strong>Stream Name</strong>, ensure <strong>Enhanced measurement</strong> is toggled <strong>ON</strong> (this automatically tracks scrolls, outbound clicks, site search, etc.), and click <strong>Create stream</strong>.</li>
+  <li>On the <strong>Web stream details</strong> screen that appears, copy your <strong>Measurement ID</strong> in the top right (it looks like <code>G-XXXXXXXXXX</code>). Close any installation pop-ups&mdash;GTM will handle the installation.</li>
+</ol>
+
+<hr>
+
+<h2>Phase 2: Set Up Google Tag Manager (GTM)</h2>
+<p>Next, create the container that will hold your tracking tags.</p>
+<ol>
+  <li>Go to <a href="https://tagmanager.google.com" target="_blank" rel="noopener noreferrer">tagmanager.google.com</a> and sign in.</li>
+  <li>Click <strong>Create Account</strong>.</li>
+  <li>Under <strong>Account Setup</strong>, enter an <strong>Account Name</strong> (usually your company or brand name) and select your <strong>Country</strong>.</li>
+  <li>Under <strong>Container Setup</strong>, enter your <strong>Container Name</strong> (usually your website domain, e.g., <code>example.com</code>).</li>
+  <li>Select <strong>Web</strong> as the target platform and click <strong>Create</strong>.</li>
+  <li>Accept the Terms of Service.</li>
+  <li>A pop-up will appear with two code snippets (<code>&lt;head&gt;</code> and <code>&lt;body&gt;</code>). Note your <strong>GTM Container ID</strong> at the top of the workspace (it looks like <code>GTM-XXXXXXX</code>).</li>
+</ol>
+
+<hr>
+
+<h2>Phase 3: Connect WordPress to Google Tag Manager</h2>
+<p>Install the GTM container onto every page of your WordPress site. Use <strong>one</strong> of the two methods below.</p>
+
+<h3>Method A: Using a Dedicated Plugin (Recommended)</h3>
+<p>Using <strong>GTM4WP</strong> is the cleanest method because it automatically injects the code in the exact right places and sets up a dataLayer for advanced tracking (like WooCommerce or contact forms).</p>
+<ol>
+  <li>Log in to your <strong>WordPress Admin Dashboard</strong>.</li>
+  <li>Go to <strong>Plugins</strong> &rarr; <strong>Add New Plugin</strong>.</li>
+  <li>Search for <strong><code>GTM4WP</code></strong> (by Thomas Geiger).</li>
+  <li>Click <strong>Install Now</strong>, then <strong>Activate</strong>.</li>
+  <li>Go to <strong>Settings</strong> &rarr; <strong>Google Tag Manager</strong>.</li>
+  <li>Paste your <strong>Google Tag Manager ID</strong> (<code>GTM-XXXXXXX</code>) into the ID field.</li>
+  <li>Ensure <strong>Container code ON/OFF</strong> is set to <strong>ON</strong>.</li>
+  <li>Leave the placement setting on <strong>Footer of the page (not recommended by Google, no tweak in template required)</strong> or <strong>Codeless injection</strong> (depending on your theme&mdash;if unsure, test in Phase 5; if it fails, switch to Method B).</li>
+  <li>Click <strong>Save Changes</strong>.</li>
+</ol>
+
+<h3>Method B: Using a Header/Footer Snippet Plugin (Alternative)</h3>
+<p>If your theme conflicts with GTM4WP's auto-injection, use <strong>WPCode</strong> to paste the exact snippets directly.</p>
+<ol>
+  <li>In WordPress, go to <strong>Plugins</strong> &rarr; <strong>Add New Plugin</strong>, search for <strong>WPCode</strong>, install, and activate it.</li>
+  <li>Go to <strong>Code Snippets</strong> &rarr; <strong>Header &amp; Footer</strong>.</li>
+  <li>In GTM, click your <code>GTM-XXXXXXX</code> ID in the top bar to reopen the two install snippets.</li>
+  <li>Copy the <strong>first snippet</strong> (the <code>&lt;script&gt;</code> block) and paste it into the <strong>Header</strong> box in WPCode.</li>
+  <li>Copy the <strong>second snippet</strong> (the <code>&lt;noscript&gt;</code> block) and paste it into the <strong>Body</strong> box in WPCode.</li>
+  <li>Click <strong>Save Changes</strong>.</li>
+</ol>
+<p><em>(Note: Clear any WordPress caching plugins like WP Rocket, LiteSpeed Cache, or Cloudflare after saving.)</em></p>
+
+<hr>
+
+<h2>Phase 4: Connect Google Analytics 4 Inside GTM</h2>
+<p>Now that GTM is installed on WordPress, configure GTM to fire your GA4 tag.</p>
+<ol>
+  <li>Return to your <strong>Google Tag Manager</strong> workspace.</li>
+  <li>In the left sidebar, click <strong>Tags</strong> &rarr; <strong>New</strong>.</li>
+  <li>Name the tag at the top left (e.g., <code>GA4 - Google Tag - All Pages</code>).</li>
+  <li>Click the <strong>Tag Configuration</strong> box.</li>
+  <li>Select <strong>Google Analytics</strong> &rarr; <strong>Google Tag</strong>.</li>
+  <li>In the <strong>Tag ID</strong> field, paste your GA4 <strong>Measurement ID</strong> (<code>G-XXXXXXXXXX</code>) that you copied in Phase 1.</li>
+  <li>Click the <strong>Triggering</strong> box below it.</li>
+  <li>Select <strong>Initialization - All Pages</strong> (preferred over standard <em>All Pages</em> so GA4 loads before other event tags fire) or <strong>All Pages</strong>.</li>
+  <li>Click <strong>Save</strong> in the top right.</li>
+</ol>
+
+<hr>
+
+<h2>Phase 5: Test and Publish Your Setup</h2>
+<p>Tags in GTM do nothing on your live site until you test and publish the container.</p>
+<ol>
+  <li>In the top-right corner of GTM, click <strong>Preview</strong>.</li>
+  <li>Google Tag Assistant will open in a new tab. Enter your full WordPress website URL (e.g., <code>https://yourwebsite.com</code>) and click <strong>Connect</strong>.</li>
+  <li>Your website will open in a new window with a <strong>"Tag Assistant Connected"</strong> badge in the bottom-right corner.</li>
+  <li>Switch back to the <strong>Tag Assistant</strong> tab and click <strong>Continue</strong>.</li>
+  <li>Under <strong>Tags Fired</strong>, verify that <strong><code>GA4 - Google Tag - All Pages</code></strong> appears.</li>
+  <li>Open <strong>Google Analytics 4</strong> in another tab, go to <strong>Reports</strong> &rarr; <strong>Realtime</strong>, and confirm you see <strong>1 active user</strong> (yourself) on the site.</li>
+  <li>Return to <strong>Google Tag Manager</strong>, close the Preview window, and click <strong>Submit</strong> (top right).</li>
+  <li>Enter a <strong>Version Name</strong> (e.g., <code>Initial GA4 Setup</code>) and click <strong>Publish</strong>.</li>
+</ol>
+
+<hr>
+
+<h3>Important Checks to Avoid Common Mistakes</h3>
+<ul>
+  <li><strong>Remove duplicate tracking:</strong> If you previously used plugins like <em>Site Kit by Google</em>, <em>MonsterInsights</em>, or pasted a <code>G-XXXXXXX</code> code into your theme settings, remove them so pageviews aren't counted twice.</li>
+  <li><strong>Exclude internal traffic:</strong> In GA4, go to <strong>Admin</strong> &rarr; <strong>Data Streams</strong> &rarr; click your stream &rarr; <strong>Configure tag settings</strong> &rarr; <strong>Show more</strong> &rarr; <strong>Define internal traffic</strong> and add your IP address so your own edits don't skew your analytics.</li>
+</ul>
